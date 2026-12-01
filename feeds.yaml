@@ -239,8 +239,8 @@ feeds:
     lang: ko
     dedicated: false
 
-  - name: 머니S              # 아웃룩 24위 (116건) — 신규 추가
-    url: https://news.google.com/rss/search?q=site:moneys.co.kr+%EC%A0%9C%EC%95%BD+%EB%B0%94%EC%9D%B4%EC%98%A4&hl=ko&gl=KR&ceid=KR:ko
+  - name: 머니S              # 아웃룩 24위 (116건) — 2026-11 동행미디어 시대(sidae.com)로 도메인 변경, moneys.co.kr은 리다이렉트
+    url: https://news.google.com/rss/search?q=site:sidae.com+%EC%A0%9C%EC%95%BD+%EB%B0%94%EC%9D%B4%EC%98%A4&hl=ko&gl=KR&ceid=KR:ko
     lang: ko
     dedicated: false
 
