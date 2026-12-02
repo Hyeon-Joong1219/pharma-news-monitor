@@ -110,6 +110,19 @@ topic_keywords:
   - 2상
   - 3상
 
+  # 영문 업계 신호 — 위 영문 용어는 규제·임상 전문어뿐이라 일반 헬스·경제 피드(CNBC Health)의
+  # 제약 기사가 걸리지 않았음 (2026-12 확인: Sanofi의 Insmed 인수, Pfizer 실적 전망 등이
+  # 버려지고 CNBC Health가 10일간 0건). 'pharma'는 'pharmacy'에 걸려 제외,
+  # 'acquisition/acquire/merger'는 WSJ의 비제약 M&A(SpaceX·Tesla 등)까지 걸려 제외
+  - drugmaker
+  - pharmaceutical
+  - biopharma
+  - biotech
+  - GLP-1
+  - obesity drug
+  - weight-loss drug
+  - vaccine
+
 # ══════════════════════════════════════════════════════════════════
 # entity_keywords — 기사 태그 표시용
 #   (dedicated 피드에서는 전체 저장, non-dedicated에서는 topic 매칭 후 추가 태그)
