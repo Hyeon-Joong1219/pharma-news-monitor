@@ -3,7 +3,10 @@ name: Fetch News
 on:
   schedule:
     - cron: '23 */3 * * *'  # 3시간마다 (UTC 0, 3, …, 21시 23분 — 예약이 몰리는 정각을 피함)
-  workflow_dispatch:          # 수동 실행 버튼
+    # GitHub 예약은 하루 1~3회만 실행되거나 20시간 넘게 건너뛰어져(2026-12 확인) 브리핑에
+    # '수집 멈춤' 경고가 떴음 → Supabase pg_cron 'fetch-news-3h'(UTC 매 3시간 41분)가
+    # private.trigger_fetch()로 이 워크플로를 dispatch 호출함. 이 예약은 보조로 유지
+  workflow_dispatch:          # 수동 실행 버튼 + Supabase pg_cron 호출
 
 concurrency:
   group: pharma-db-write    # cleanup.yml과 동일한 그룹 → 동시 실행 방지
